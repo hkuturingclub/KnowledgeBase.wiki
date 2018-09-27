@@ -1,0 +1,1 @@
+A Chi Sun Hackathon is being organised in 2018/19 Semester 1 in Chi Sun College to increase technical awareness among the residents of the college. It is targeted towards all residents regardless of their technical background. Inline with the college's theme of "Digital Citizenship", the hackathon aims to generate projects to improve life in Chi Sun College.
