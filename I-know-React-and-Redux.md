@@ -1,1 +1,0 @@
-I know React and Redux
