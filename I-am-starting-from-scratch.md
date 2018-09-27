@@ -9,7 +9,8 @@ You don't have to be a computer scientist to know web development. Computer scie
 2. [Complete Basic CSS exercises](https://learn.freecodecamp.org/responsive-web-design/basic-css)
 3. [Complete Visual Design exercises](https://learn.freecodecamp.org/responsive-web-design/applied-visual-design)
 4. [Complete Responsive Design exercises](https://learn.freecodecamp.org/responsive-web-design/responsive-web-design-principles)
-5. [Create one of the projects listed here](https://learn.freecodecamp.org/responsive-web-design/responsive-web-design-projects/) and share in the main WhatsApp group! (We would love to see your progress 😃)
+5. [Complete Bootstrap exercises](https://learn.freecodecamp.org/front-end-libraries/bootstrap) (Bootstrap is a giant collection of handy, reusable bits of code written in HTML, CSS, and JavaScript. It’s also a front-end development framework that enables developers & designers to quickly build fully responsive websites. Bootstrap saves you from writing lots of CSS code, giving you more time to spend on designing webpages.)
+6. [Create one of the projects listed here](https://learn.freecodecamp.org/responsive-web-design/responsive-web-design-projects/) and share in the main WhatsApp group! (We would love to see your progress 😃)
 
 ### If you face any problem, do the following until you solve it:
 1. 💻 Use "get a hint" or "watch a video" option on FreeCodeCamp.
