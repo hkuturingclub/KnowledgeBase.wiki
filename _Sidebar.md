@@ -3,6 +3,7 @@
   * [I am starting from scratch](https://github.com/hkuturingclub/KnowledgeBase/wiki/I-am-starting-from-scratch)
   * [I know HTML/CSS](https://github.com/hkuturingclub/KnowledgeBase/wiki/I-know-HTML-CSS)
   * [I know JavaScript](https://github.com/hkuturingclub/KnowledgeBase/wiki/I-know-JavaScript)
+  * [I know jQuery](https://github.com/hkuturingclub/KnowledgeBase/wiki/I-know-jQuery)
   * [I don't know Git](https://github.com/hkuturingclub/KnowledgeBase/wiki/I-don't-know-Git)
   * [I know React](https://github.com/hkuturingclub/KnowledgeBase/wiki/I-know-React)
   * [I know React and Redux](https://github.com/hkuturingclub/KnowledgeBase/wiki/I-know-React-and-Redux)
