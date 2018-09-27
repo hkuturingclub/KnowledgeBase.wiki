@@ -4,7 +4,7 @@ So you already know HTML and CSS, next stop is JavaScript and after that you can
 
 We will use [FreeCodeCamp](https://learn.freecodecamp.org/) again because it teaches you by making you do rather than watch stuff.
 
-Oh and btw, you are not just learning web development here. If you don't know programming already, you are also learning how to code by learning JavaScript.
+Oh and btw, you are not just learning web development here. If you don't know programming, by following this tutorial you are also learning how to code.
 
 ### What to do:
 1. [Complete Basic JavaScript Exercises](https://learn.freecodecamp.org/javascript-algorithms-and-data-structures/basic-javascript)
