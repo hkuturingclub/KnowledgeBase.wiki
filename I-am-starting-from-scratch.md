@@ -17,4 +17,6 @@ You don't have to be a computer scientist to know web development. Computer scie
 2. 🔍 Google for at least 10 minutes. ([The Read-Search-Ask Methodology for getting unstuck](https://forum.freecodecamp.org/t/the-read-search-ask-methodology-for-getting-unstuck/137307))
 3. 📱 Send a message in the Turing Club WhatsApp group and someone will help you out.
 
-Congratulations on finishing! 💃 
+Congratulations on finishing! 💃
+
+If you have any suggestion or feedback about this tutorial, share it in the group so we can improve it for those after you.
