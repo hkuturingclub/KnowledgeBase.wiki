@@ -1,0 +1,1 @@
+Two workshops are being organised in Chi Sun College in 2018/19 Semester 1 to introduce web development and programming to non-technical residents of the college. We believe that everyone should know how to code and through these workshops we want everyone to know how to make a simple website.
