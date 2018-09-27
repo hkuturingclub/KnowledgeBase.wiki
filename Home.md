@@ -2,6 +2,9 @@ Through sharing learning resources to centralizing project information, the Turi
 
 Check out the sidebar to find what you are looking for.
 
+## Learning Resources
+If you want to learn any of the below technologies, just click the link and follow the learning paths.
+
 ### If you are in Tech Team B, you should at least know:
   * [1. HTML/CSS](https://github.com/hkuturingclub/KnowledgeBase/wiki/HTML-&-CSS)
   * [2. JavaScript](https://github.com/hkuturingclub/KnowledgeBase/wiki/JavaScript)
