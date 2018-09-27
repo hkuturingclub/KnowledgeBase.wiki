@@ -1,0 +1,1 @@
+The Chi Sun Smart Laundry System is a hardware-assisted solution to make laundry in Chi Sun College convenient. You can see whether washers and dryers are free right from your room using a [website](https://hkuturingclub.github.io/SLS/).
