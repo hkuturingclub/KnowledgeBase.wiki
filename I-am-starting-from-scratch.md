@@ -1,4 +1,4 @@
-We believe learning by doing is the best way to learn 💪Rather than watching boring videos, let's get our hands dirty right away. We will be using [FreeCodeCamp](https://learn.freecodecamp.org/) to learn. This way you don't have to worry about setting up the right software in your PC.
+We believe learning by doing is the best way to learn 💪Rather than watching long and boring videos, let's get our hands dirty right away. We will be using [FreeCodeCamp](https://learn.freecodecamp.org/) to learn. This way you don't have to worry about setting up the right software in your PC.
  
 Most FreeCodeCamp exercises exaggerate the time it takes to complete them so don't get scared from that. In my opinion, web dev is just a skill and anyone can learn it.
 
