@@ -1,7 +1,7 @@
 * [Home](https://github.com/hkuturingclub/KnowledgeBase/wiki)
 * Learn
   * [1. I am starting from scratch](https://github.com/hkuturingclub/KnowledgeBase/wiki/I-am-starting-from-scratch)
-  * [2. I know HTML/CSS](https://github.com/hkuturingclub/KnowledgeBase/wiki/I-know-HTML-CSS)
+  * [2. I know HTML/CSS](https://github.com/hkuturingclub/KnowledgeBase/wiki/I-know-HTML-&-CSS)
   * [3. I know JavaScript](https://github.com/hkuturingclub/KnowledgeBase/wiki/I-know-JavaScript)
   * [4. I know jQuery](https://github.com/hkuturingclub/KnowledgeBase/wiki/I-know-jQuery)
   * [5. I don't know Git](https://github.com/hkuturingclub/KnowledgeBase/wiki/I-don't-know-Git)
