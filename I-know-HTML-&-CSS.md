@@ -19,3 +19,5 @@ Oh and btw, you are not just learning web development here. If you don't know pr
 3. 📱 Send a message in the Turing Club WhatsApp group and someone will help you out.
 
 Congratulations on finishing! 💃 
+
+If you have any suggestion or feedback about this tutorial, share it in the group so we can improve it for those after you.
