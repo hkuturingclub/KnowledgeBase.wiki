@@ -28,9 +28,10 @@ Once we have a website, we will publish it on Github which offers free hosting o
 13. Scroll down to "Github Pages" and set the source as `master` branch
 14. You will have a live website on `https://[YOUR_GITHUB_USERNAME].github.io`
 15. Try to understand the HTML5 Boilerplate
-16. Use [Atom Editor](https://atom.io/) to open the boilerplate above and build your personal website on top of it
-17. Repeat steps 9 to 11
-18. Your personal website will be live 😃 (Don't forget to share it in the main WhatsApp group!)
+16. Use [Atom Editor](https://atom.io/) to open the boilerplate above
+17. Build your personal website on top of the boilerplate
+18. Repeat steps 9 to 11 to push the changes to Github
+19. Your personal website will be live 😃 (Don't forget to share it in the main WhatsApp group!)
 
 
 ### If you face any problem, do the following until you solve it:
