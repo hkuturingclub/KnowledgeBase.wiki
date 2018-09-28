@@ -1,6 +1,6 @@
 So you know HTML, CSS, Bootstrap, JavaScript and jQuery. That's everything you need to know to get started with web development. Let's learn **how to properly put these technologies together** into a website, **share** it with others and **publish** it.
 
-### 1. Properly put them together
+### 1. Properly put the technologies together
 
 Read [this](https://www.creativebloq.com/web-design/how-use-html-boilerplate-11513798).
 
