@@ -3,7 +3,7 @@ Through compiling learning resources and centralizing project information, the T
 Check out the sidebar to find what you are looking for.
 
 ## Learning Resources
-If you want to learn any of the below technologies, just click the link and follow the learning paths.
+If you want to learn any of the below technologies, just click the link and follow the learning paths. The tutorials don't assume any prior technical background.
 
 ### If you are in Tech Team B, you should at least know:
   * [1. HTML/CSS](https://github.com/hkuturingclub/KnowledgeBase/wiki/HTML-&-CSS)
