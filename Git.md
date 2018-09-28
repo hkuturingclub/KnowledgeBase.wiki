@@ -20,17 +20,17 @@ Once we have a website, we will publish it on Github which offers free hosting o
 5. Learn basic command line commands for Windows [here](https://www.digitalcitizen.life/command-prompt-how-use-basic-commands) and for Linux/MacOS [here](https://medium.freecodecamp.org/conquering-the-command-line-f85f5e46c07c).
 6. In your Command Prompt/terminal, change into the directory where you extracted the boilerplate in step 4.
 7. `git init` to initialize a git repository.
-8. `git add -A` to stage all files.
-9. `git commit -m "Initial files"` to create a commit with the message "Initial Files"
-10. `git remote add origin https://github.com/[YOUR_GITHUB_USERNAME]/[YOUR_GITHUB_USERNAME].github.io.git` to add your Github repository as the remote repository
+8. `git remote add origin https://github.com/[YOUR_GITHUB_USERNAME]/[YOUR_GITHUB_USERNAME].github.io.git` to add your Github repository as the remote repository
+9. `git add -A` to stage all files.
+10. `git commit -m "Initial files"` to create a commit with the message "Initial Files" 
 11. `git push origin master` to push your files to your Github
 12. Go to your Github repository's settings `https://github.com/[YOUR_GITHUB_USERNAME]/[YOUR_GITHUB_USERNAME].github.io/settings`
 13. Scroll down to "Github Pages" and set the source as `master` branch
 14. You will have a live website on `https://[YOUR_GITHUB_USERNAME].github.io`
 15. Try to understand the HTML5 Boilerplate
-16. Make changes to it to convert it into your own personal website
-17. Repeat steps 8 to 11
-18. Your personal website will be live 😃 
+16. Use [Atom Editor](https://atom.io/) to open the boilerplate above and build your personal website on top of it
+17. Repeat steps 9 to 11
+18. Your personal website will be live 😃 (Don't forget to share it in the main WhatsApp group!)
 
 
 ### If you face any problem, do the following until you solve it:
